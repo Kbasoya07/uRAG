@@ -1,5 +1,5 @@
 % Statistics for Kbasoya07/uRAG
-% Generated for [Kbasoya07/uRAG](https://github.com/Kbasoya07/uRAG) with [jgehrcke/github-repo-stats](https://github.com/jgehrcke/github-repo-stats) at 2026-12-05 05:52 UTC.
+% Generated for [Kbasoya07/uRAG](https://github.com/Kbasoya07/uRAG) with [jgehrcke/github-repo-stats](https://github.com/jgehrcke/github-repo-stats) at 2026-12-06 05:39 UTC.
 
 
 ## Views
